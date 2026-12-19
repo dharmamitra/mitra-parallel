@@ -2,7 +2,7 @@
 
 # MITRA-parallel: A Large-Scale Parallel Corpus for Sanskrit, Buddhist Chinese, and Tibetan
 
-[![arXiv](https://img.shields.io/badge/arXiv-2601.06400-blue)](https://arxiv.org/pdf/2601.06400)
+[![arXiv](https://img.shields.io/badge/arXiv-2601.06400-blue)](https://arxiv.org/pdf/2601.06400) [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 ## Overview
 
@@ -63,12 +63,19 @@ If you use this dataset or models, please cite:
 - For more information and updates, see the [project website](http://dharmamitra.org) 
 
 ## License
-The MITRA-parallel dataset is released under the [Creative Commons Attribution-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-sa/4.0/) (CC BY-SA 4.0). This means you are free to:
+
+> [!IMPORTANT]
+> **Non-commercial use only.** Commercial use of this dataset is not permitted.
+
+The MITRA-parallel dataset is released under the [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License](https://creativecommons.org/licenses/by-nc-sa/4.0/) (CC BY-NC-SA 4.0). This means you are free to:
 - Share — copy and redistribute the material in any medium or format
-- Adapt — remix, transform, and build upon the material for any purpose, even commercially
+- Adapt — remix, transform, and build upon the material
 
 Under the following terms:
 - Attribution — You must give appropriate credit, provide a link to the license, and indicate if changes were made
+- **NonCommercial — You may not use the material for commercial purposes**
 - ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original
 
-For more details, see the full [LICENSE](LICENSE) file. 
+This release was first published under CC BY-SA 4.0; since December 2026 it is distributed here under CC BY-NC-SA 4.0, like the rest of the repository.
+
+For more details, see the full [LICENSE](../LICENSE) file.
