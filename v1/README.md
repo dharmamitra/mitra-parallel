@@ -76,6 +76,4 @@ Under the following terms:
 - **NonCommercial — You may not use the material for commercial purposes**
 - ShareAlike — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original
 
-This release was first published under CC BY-SA 4.0; since December 2026 it is distributed here under CC BY-NC-SA 4.0, like the rest of the repository.
-
 For more details, see the full [LICENSE](../LICENSE) file.
