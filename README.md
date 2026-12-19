@@ -43,8 +43,6 @@ are released under the
 - **ShareAlike (SA)** — if you remix, transform, or build upon the material,
   you must distribute your contributions under the same license.
 
-`v1/` was first released under CC BY-SA 4.0; since December 2026 it is
-distributed here under CC BY-NC-SA 4.0, like the rest of the repository. The
-reference translations in [`v2/evaluation/`](v2/evaluation/) come from
+The reference translations in [`v2/evaluation/`](v2/evaluation/) come from
 third-party sources and remain subject to the terms of those sources; see
 the [attribution notes](v2/evaluation/README.md#attribution) there.
